@@ -1,3 +1,4 @@
+[[es:home|Página principal (en español)]]
 
 # Index
 
