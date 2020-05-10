@@ -13,7 +13,8 @@
 9. [[Limit connected devices by users]]
 10. [[Bandwidth and Time Counters creation]] - FreeRadius and daloRadius configuration
 11. [[The Bandwidth Counter Problem]] - How to solve it, Ubiquiti AP's Bugs
-12. [[Alternatives to daloRadius]]
+12. [[Setup this scripts and configuration]]
+13. [[Alternatives to daloRadius]]
 
 # Collaboration and suggestions
 
