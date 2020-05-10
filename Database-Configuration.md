@@ -31,7 +31,7 @@ CREATE DATABASE radius;
 exit
 ```
 
-# Create the RADIUS TABLES
+# FreeRadius Tables
 
 ## Download good schema for FR3
 
@@ -41,4 +41,21 @@ FreeRadius by default download a mysql tables that are from FreeRadius 2.0 and f
 cd /etc/freeradius/3.0/mods-config/sql/main/mysql/
 sudo mv schema.sql schema.sql.old
 wget https://raw.githubusercontent.com/FreeRADIUS/freeradius-server/v3.0.x/raddb/mods-config/sql/main/mysql/schema.sql
+```
+
+## Creating the FreeRadius SQL Schema (Tables setup)
+
+To create the tables we should use previous downloaded schema and type:
+
+```bash
+sudo mysql -u root radius < /etc/freeradius/3.0/mods-config/sql/main/mysql/schema.sql
+sudo mysql -u root radius < /etc/freeradius/3.0/mods-config/sql/main/mysql/setup.sql
+```
+
+## Creating the daloRadius SQL Schema
+
+We will use the same database (`radius`) but feel free to use other knowing that you should change database param in daloRadius configuration.
+
+```bash
+sudo mysql -u root radius < /var/www/daloradius/contrib/db/mysql-daloradius.sql
 ```
