@@ -6,7 +6,7 @@ We are doing all this with Ubuntu Server 18.04, this could change depending on y
 
 # Installed versions
 
-* Ubuntu Server: `18.04` **The installation of the server will not be covered here**
+* Ubuntu Server: `18.04` **The installation of the server will not be covered by this guide**
 * Free Radius (FR3): `3.0.16`
 * MariaDB: `10.4`
 * Apache: `2.4`
