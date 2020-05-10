@@ -1,4 +1,4 @@
-<code>
+```bash
 sudo apt-get install freeradius freeradius-utils freeradius-config -y
 sudo apt-get install freeradius-mysql -y
 sudo systemctl enable freeradius
@@ -28,4 +28,4 @@ mkdir -p /var/www/daloradius/contrib/scripts/maintenance/vendor/unifi-freeradius
 git clone -- https://github.com/gtrabanco/unifi-freeradius-scripts /var/www/daloradius/contrib/scripts/maintenance/vendor/unifi-freeradius-scripts && \
     cp /var/www/daloradius/contrib/scripts/maintenance/vendor/unifi-freeradius-scripts/app/config/dist.env /var/www/daloradius/contrib/scripts/maintenance/vendor/unifi-freeradius-scripts/app/config/.env && \
     sudo chown www-data:www-data -R /var/www/daloradius
-</code>
+```
