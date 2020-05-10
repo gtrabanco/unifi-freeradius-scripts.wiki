@@ -14,7 +14,9 @@
 10. [[Bandwidth and Time Counters creation]] - FreeRadius and daloRadius configuration
 11. [[The Bandwidth Counter Problem]] - How to solve it and performance problem of the fix, Ubiquiti AP's Bugs
 12. [[Unifi FreeRaius Scripts configuration]]
-13. [[Alternatives to daloRadius]]
+13. [[Fix users that does not exists connected]] - Over Android (anonymous connections)
+14. [[Automatically backups]]
+15. [[Alternatives to daloRadius]]
 
 # Collaboration and suggestions
 
