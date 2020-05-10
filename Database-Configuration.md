@@ -59,3 +59,31 @@ We will use the same database (`radius`) but feel free to use other knowing that
 ```bash
 sudo mysql -u root radius < /var/www/daloradius/contrib/db/mysql-daloradius.sql
 ```
+
+# Create a new database users
+
+We will create a user for PHPMyAdmin and manage all databases. We also create a user for daloRadius.
+
+You must change `<password>` text with your desired user password. Do not forget them because you will use them later.
+
+First prompt to the MariaDB Console
+```bash
+$ sudo mysql -u root
+```
+
+Then enter this SQL sentence to create a user for daloRadius:
+
+```sql
+CREATE USER 'daloUser'@'localhost' IDENTIFIED BY '<password>';
+GRANT ALL PRIVILEGES ON radius . * TO 'daloUser'@'localhost';
+FLUSH PRIVILEGES;
+```
+
+After that and before `exit` create a user to access through PHPMyAdmin. If you won't use PHPMyAdmin you can avoid this, but remember to came here and do this if you will use it:
+
+```sql
+CREATE USER 'phpmyadminuser'@'localhost' IDENTIFIED BY '<password>';
+GRANT ALL PRIVILEGES ON *.* TO 'phpmyadminuser'@'localhost' WITH GRANT OPTION;
+FLUSH PRIVILEGES;
+exit
+```
