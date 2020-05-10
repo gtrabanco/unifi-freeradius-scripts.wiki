@@ -4,6 +4,14 @@ You should know how to use ssh or bash console to make all the installation. You
 
 We are doing all this with Ubuntu Server 18.04, this could change depending on your Linux distribution but you can use this guide as helper.
 
+# Installed versions
+
+* Ubuntu Server: `18.04`
+* Free Radius (FR3): `3.0.16`
+* MariaDB: `10.4`
+* Apache: `2.4`
+* daloRadius: `1.1-2`
+
 # FreeRadius Installation
 
 ```bash
@@ -53,3 +61,7 @@ git clone -- https://github.com/gtrabanco/unifi-freeradius-scripts /var/www/dalo
     cp /var/www/daloradius/contrib/scripts/maintenance/vendor/unifi-freeradius-scripts/app/config/dist.env /var/www/daloradius/contrib/scripts/maintenance/vendor/unifi-freeradius-scripts/app/config/.env && \
     sudo chown www-data:www-data -R /var/www/daloradius
 ```
+
+# Final
+
+Now we have all stuff downloaded so right now we should configure all things to work together.
