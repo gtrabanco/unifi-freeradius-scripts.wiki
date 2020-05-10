@@ -87,3 +87,7 @@ GRANT ALL PRIVILEGES ON *.* TO 'phpmyadminuser'@'localhost' WITH GRANT OPTION;
 FLUSH PRIVILEGES;
 exit
 ```
+
+# Performance optimizations
+
+If you have a lot of users you will need to optimize the MariaDB configuration, I did some steps here which reduces the load (please if you are expert on this, maybe you can provide some documentation here).
