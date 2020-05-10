@@ -1,4 +1,4 @@
-[[Página principal (en español)|es/Home]]
+[[Spanish]]
 
 # Index
 
