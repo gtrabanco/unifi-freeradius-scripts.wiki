@@ -27,7 +27,7 @@ sudo apt-get install mariadb-server mariadb-client -y
 sudo systemctl enable mariadb
 ```
 
-# Apache Installation and enabling PHP with Apache Server
+# Apache and PHPMyAdmin Installation and enabling PHP with Apache Server
 
 ```bash
 sudo apt-get install apache2 -y
