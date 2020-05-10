@@ -2,6 +2,6 @@
 
 # Index
 
-1. [[About this and the intention of the project]]
+1. [[Intention of the project... (About this)]]
 2. [[Requirements]]
 
