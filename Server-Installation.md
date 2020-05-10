@@ -1,0 +1,31 @@
+`
+sudo apt-get install freeradius freeradius-utils freeradius-config -y
+sudo apt-get install freeradius-mysql -y
+sudo systemctl enable freeradius
+ 
+sudo apt-get install mariadb-server mariadb-client -y
+sudo systemctl enable mariadb
+ 
+sudo apt-get install apache2 -y
+sudo apt-get install php libapache2-mod-php -y
+sudo apt-get install php-common php-gd php-curl php-mysql php-gd php-mail php-mail-mime php-pear php-db -y
+sudo apt install phpmyadmin php-mbstring php-gettext -y
+sudo a2enmod mpm_prefork && sudo a2enmod php7.2 && sudo a2enmod ssl
+sudo phpenmod mbstring
+sudo service apache2 restart
+ 
+pear install MDB2
+pear install MDB2#mysqli
+pear install DB
+pear install -a Mail
+pear install -a Mail_Mime
+ 
+git clone -- https://github.com/lirantal/daloradius/ /var/www/daloradius && \
+    sudo chown www-data:www-data -R /var/www/daloradius && \
+    sudo chmod 644 /var/www/daloradius/library/daloradius.conf.php
+ 
+mkdir -p /var/www/daloradius/contrib/scripts/maintenance/vendor/unifi-freeradius-scripts && \
+git clone -- https://github.com/gtrabanco/unifi-freeradius-scripts /var/www/daloradius/contrib/scripts/maintenance/vendor/unifi-freeradius-scripts && \
+    cp /var/www/daloradius/contrib/scripts/maintenance/vendor/unifi-freeradius-scripts/app/config/dist.env /var/www/daloradius/contrib/scripts/maintenance/vendor/unifi-freeradius-scripts/app/config/.env && \
+    sudo chown www-data:www-data -R /var/www/daloradius
+`
