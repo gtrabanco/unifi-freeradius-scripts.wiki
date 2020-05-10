@@ -1,6 +1,6 @@
 # Introduction
 
-You should know how to use ssh or bash console to make all the installation. You should know and use VIM or NANO respectively when editing files.
+You should know how to use ssh or bash console to make all the installation. You should know and use VIM or NANO (text editors) respectively when editing files.
 
 We are doing all this with Ubuntu Server 18.04, this could change depending on your Linux distribution but you can use this guide as helper.
 
