@@ -91,3 +91,11 @@ exit
 # Performance optimizations
 
 If you have a lot of users you will need to optimize the MariaDB configuration, I did some steps here which reduces the load (please if you are expert on this, maybe you can provide some documentation here).
+
+## Database backup
+
+If you do this after setup as I did, you must do a complete backup firstly because it could be a mess... Then we need the backup to cleanup all databases and later restore them. To do the backup (I did in root home dir) by executing:
+
+```bash
+$ sudo mysqldump --all-databases > ~/all-dbs.sql
+```
