@@ -94,8 +94,24 @@ If you have a lot of users you will need to optimize the MariaDB configuration, 
 
 ## Database backup
 
-If you do this after setup as I did, you must do a complete backup firstly because it could be a mess... Then we need the backup to cleanup all databases and later restore them. To do the backup (I did in root home dir) by executing:
+You must do a complete backup firstly because it could be a mess... Then we need the backup to cleanup all databases and later restore them. To do the backup (I did in root home dir) by executing:
 
 ```bash
 $ sudo mysqldump --all-databases > ~/all-dbs.sql
 ```
+
+> This is necessary because even if you did not used the database engine before. Please do it to later restore all of the databases.
+
+> You can also do this through PHPMyAdmin
+
+## InnoDB Engine Configuration
+
+## Cache and MariaDB Memory
+
+## Cleanup all databases
+
+## Restore all databases
+
+## Identify slow querys
+
+## Improving slow querys
