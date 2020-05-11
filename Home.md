@@ -5,7 +5,7 @@
 1. [[Intention of the project (About this...)]]
 2. [[Requirements]]
 3. [[Server Installation]] - FreeRadius, MariaDB, Apache and daloRadius
-4. [[Database Configuration]] - and performance configuration
+4. [[Database Configuration]] - performance configuration and solving PHPMyAdmin Errors
 5. [[FreeRadius Certificates generation]]
 6. [[FreeRadius Configuration]]
 7. [[Apache and daloRadius Configuration]]
