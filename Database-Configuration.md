@@ -104,9 +104,37 @@ $ sudo mysqldump --all-databases > ~/all-dbs.sql
 
 > You can also do this through PHPMyAdmin
 
-## InnoDB Engine Configuration
+## InnoDB Engine Configuration, Cache and MariaDB Memory
 
-## Cache and MariaDB Memory
+This is the file commented, you should add, replace or personalize some of this params in `InnoDB` section:
+
+```
+#
+# * InnoDB
+#
+# InnoDB is enabled by default with a 10MB datafile in /var/lib/mysql/.
+# Read the manual for more InnoDB related options. There are many!
+innodb=ON
+innodb_data_home_dir = /var/lib/mysql
+innodb_data_file_path = ibdata1:2000M;ibdata2:10M:autoextend
+innodb_log_group_home_dir = /var/lib/mysql
+# You can set .._buffer_pool_size up to 50 - 80 %
+# of RAM but beware of setting memory usage too high
+innodb_buffer_pool_size = 4G
+#innodb_additional_mem_pool_size = 20M
+# Set .._log_file_size to 25 % of buffer pool size
+innodb_log_file_size = 100M
+innodb_log_buffer_size = 8M
+innodb_flush_log_at_trx_commit = 1
+innodb_lock_wait_timeout = 50
+ 
+ 
+innodb_log_files_in_group       = 2
+innodb_log_file_size            = 256M
+innodb_flush_log_at_trx_commit  = 1
+innodb_file_per_table           = OFF
+innodb_buffer_pool_size         = 3000M
+```
 
 ## Cleanup all databases
 
