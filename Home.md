@@ -6,7 +6,7 @@
 2. [[Requirements]]
 3. [[Server Installation]] - FreeRadius, MariaDB, Apache and daloRadius
 4. [[Database Configuration]] - and performance configuration
-5. [[Certificates generation]]
+5. [[FreeRadius Certificates generation]]
 6. [[FreeRadius Configuration]]
 7. [[Apache and daloRadius Configuration]]
 8. [[Unifi Controller configuration to use RADIUS]]
