@@ -115,3 +115,5 @@ $ sudo mysqldump --all-databases > ~/all-dbs.sql
 ## Identify slow querys
 
 ## Improving slow querys
+
+# Automatically Database Backups
