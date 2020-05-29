@@ -1,18 +1,20 @@
+« [[|Homepage]]
+
 1. [[Intention of the project (About this...)]]
 2. [[Requirements]]
-3. [[Network Scenario]] - Understanding typical network and the theoretical concepts about this use case
-4. [[Server Installation]] - FreeRadius, MariaDB, Apache and daloRadius
-5. [[Database Configuration]] - performance configuration and solving PHPMyAdmin Errors
+3. [[Network Scenario]]
+4. [[Server Installation]]
+5. [[Database Configuration]]
 6. [[FreeRadius Certificates generation]]
 7. [[FreeRadius Configuration]]
 8. [[Apache and daloRadius Configuration]]
 9. [[Unifi Controller configuration to use RADIUS]]
 10. [[Limit connected devices by users]]
-11. [[Bandwidth and Time Counters creation]] - FreeRadius and daloRadius configuration
-12. [[The Bandwidth Counter Problem]] - How to solve it and performance problem of the fix, Ubiquiti AP's Bugs
+11. [[Bandwidth and Time Counters creation]]
+12. [[The Bandwidth Counter Problem]]
 13. [[Unifi FreeRaius Scripts complete param configuration]]
-14. [[Fix users that does not exists connected]] - Over Android (anonymous connections)
+14. [[Fix users that does not exists connected]]
 15. [[Automatically backups]]
 16. [[Alternatives to daloRadius]]
 
-« [[Home|Homepage]]
+« [[|Homepage]]
