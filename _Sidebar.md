@@ -17,4 +17,4 @@
 15. [[Automatically backups]]
 16. [[Alternatives to daloRadius]]
 
-« [[Homepage|:wiki]]
+« [[Home|Home]]
