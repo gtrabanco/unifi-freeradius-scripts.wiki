@@ -1,4 +1,4 @@
-« [[|Homepage]]
+« [[Homepage|]]
 
 1. [[Intention of the project (About this...)]]
 2. [[Requirements]]
@@ -17,4 +17,4 @@
 15. [[Automatically backups]]
 16. [[Alternatives to daloRadius]]
 
-« [[|Homepage]]
+« [[Homepage|]]
