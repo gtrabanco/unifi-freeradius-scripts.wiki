@@ -51,3 +51,9 @@ In ideal Unifi Wireless network all hardware would be Unifi. So we will keep thi
 This not a topic here but consider to have it if you have a Unifi network, it will help a lot.
 
 Official site: https://github.com/unifi-poller/unifi-poller
+
+## Disk space
+
+The FreeRadius logs depends on how many users are heavy, would be a great idea mount another disk for that in the point `/var/log`.
+
+Also would be great have the mysql stuff and backups in other disk so consider to have another mount point at `/var/lib` and if you will want the backups in a separate disk `/var/lib/automysqlbackup`.
