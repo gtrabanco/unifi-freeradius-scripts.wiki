@@ -25,6 +25,7 @@ Be noticed that in our case staled sessions are managed by daloRadius, if you al
 15. [[Automatically backups]]
 16. [[Alternatives to daloRadius]]
 Apendix I. [[What stuff do every script]] - Explaining the scripts one by one
+Apendix II. [[SQL Operations]]
 
 # Collaboration and suggestions
 
