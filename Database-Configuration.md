@@ -163,4 +163,4 @@ sudo automysqlbackup
 sudo vim /etc/default/automysqlbackup
 ```
 
-Configure that file at your desires... =)
+Configure that file with your desired configuration... =)
