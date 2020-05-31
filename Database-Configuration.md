@@ -138,10 +138,29 @@ innodb_buffer_pool_size         = 3000M
 
 ## Cleanup all databases
 
+Just in case that when you try to run the database you receive an error, do this:
+* https://stackoverflow.com/questions/15694168/error-tablespace-for-table-xxx-exists-please-discard-the-tablespace-before-imp
+
 ## Restore all databases
+
+```bash
+sudo mysql -u root < ~/all-dbs.sql
+```
 
 ## Identify slow querys
 
-## Improving slow querys
+After the database is running just check this file `/var/log/mysql/mariadb-slow.log`.  It will help you to improve your SQL Queries.
+
+You can also use scripts like [[https://github.com/major/MySQLTuner-perl|MySQLTunner]]
 
 # Automatically Database Backups
+
+I installed a tool that do a database backup to `/var/lib/automysqlbackup`. This will use some space so configure this tool to do a backup in other mounted disk would be a great idea.
+
+```bash
+sudo apt intall automysqlbackup
+sudo automysqlbackup
+sudo vim /etc/default/automysqlbackup
+```
+
+Configure that file at your desires... =)
