@@ -1,5 +1,11 @@
 [[Spanish]]
 
+If you don't neeed all these stuff because you already has a Unifi Setup with FreeRadius Server, go to titles: 9, 12, 13, 14
+
+Be noticed that in our case staled sessions are managed by daloRadius, if you already has FreeRadius Server setup I suppose that you are already managing these stuff well.
+
+**ADVICE** There are some things of FreeRadius that are imposible to handle because RADIUS is not implemented in the AP's and looks that is not the Ubiquiti to implement them. That's why I have to develop these scripts.
+
 # Index
 
 1. [[Intention of the project (About this...)]]
@@ -18,6 +24,7 @@
 14. [[Fix users that does not exists connected]] - Over Android (anonymous connections)
 15. [[Automatically backups]]
 16. [[Alternatives to daloRadius]]
+Apendix I. [[What stuff do every script]] - Explaining the scripts one by one
 
 # Collaboration and suggestions
 
