@@ -24,8 +24,9 @@ Be noticed that in our case staled sessions are managed by daloRadius, if you al
 14. [[Fix users that does not exists connected]] - Over Android (anonymous connections)
 15. [[Automatically backups]]
 16. [[Alternatives to daloRadius]]
-Apendix I. [[What stuff do every script]] - Explaining the scripts one by one
-Apendix II. [[SQL Operations]]
+17. [[Solving errors]]
+18. Apendix II. [[What stuff do every script]] - Explaining the scripts one by one
+19. Apendix III. [[SQL Operations]]
 
 # Collaboration and suggestions
 
