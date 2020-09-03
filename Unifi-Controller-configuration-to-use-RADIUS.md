@@ -1,0 +1,3 @@
+I do not have this documented in my personal doc, so this is pending to do in both versions...
+
+Just need a local admin user because this will need a user that can reconnect clients.
